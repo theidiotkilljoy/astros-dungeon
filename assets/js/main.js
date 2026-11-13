@@ -128,7 +128,7 @@
 (() => {
   const banner = document.createElement('div');
   banner.className = 'sale-banner';
-  banner.textContent = 'ALL APPAREL 20% OFF';
+  banner.textContent = 'ALL APPAREL 20% OFF UNTIL 12/1';
 
   const siteBrand = document.querySelector('.site-brand');
   const landingLogo = document.querySelector('.landing .logo');
