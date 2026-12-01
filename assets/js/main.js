@@ -121,9 +121,9 @@
   });
 })();
 
-
+/*
 // ---------------------------
-// Site-wide apparel sale banner ---- COMMENT THIS OUT LATER, sale ends Nov 15th
+// Site-wide apparel sale banner ---- COMMENT THIS OUT when sale ends
 // ---------------------------
 (() => {
   const banner = document.createElement('div');
@@ -139,3 +139,4 @@
     landingLogo.insertAdjacentElement('afterend', banner);
   }
 })();
+*/
